@@ -1,0 +1,22 @@
+question,answer
+Q1 delivered orders after cleaning,316981
+Q2 net GMV Bengaluru since launch,32123771.74
+Q2 net GMV Mumbai since launch,29164027.49
+Q2 net GMV Gurugram since launch,17017372.66
+Q2 net GMV Hyderabad since launch,16815852.52
+Q3 night order share %,16.89
+Q4 night AOV,475.08
+Q4 day AOV,575.30
+Q5 night on-time %,80.31
+Q5 day on-time %,66.58
+Q6 night contribution per order,-21.52
+Q6 day contribution per order,97.99
+Q7 most negative city,Hyderabad -52.14
+Q8 night repeat rate %,85.72
+Q9 night refund rate %,2.72
+Q9 day refund rate %,1.81
+Q10 duplicate rows removed,3702
+Q11 raw UTC rows,102224
+Q12 free delivery night orders per user,0.747
+Q12 control night orders per user,0.650
+Q12 lift %,14.85
